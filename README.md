@@ -53,4 +53,4 @@ companion inside Odoo 17, 18 and 19, on its way to the Odoo Apps Store.
 
 - **Portfolio**: [znad-odoo-dev.github.io](https://znad-odoo-dev.github.io)
 - **LinkedIn**: [ibrahim-elzand](https://www.linkedin.com/in/ibrahim-elzand/)
-- **Email**: [id7sp22@gmail.com](mailto:id7sp22@gmail.com)
+- **Email**: [ibrahim.elznad@gmail.com](mailto:ibrahim.elznad@gmail.com)
