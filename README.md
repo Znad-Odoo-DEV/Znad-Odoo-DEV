@@ -26,7 +26,6 @@ companion inside Odoo 17, 18 and 19, on its way to the Odoo Apps Store.
 
 | Site | What it is |
 | --- | --- |
-| [**Royal Wooden**](https://znad-odoo-dev.github.io/royal-wooden/) ([code](https://github.com/Znad-Odoo-DEV/royal-wooden)) | Corporate website for a UAE maker of wooden doors, windows and bespoke architectural woodwork. Astro, static. |
 | [**malakalreem.com**](https://malakalreem.com) | Bespoke WordPress theme for an investment group across real estate, construction, engineering, MEP, natural stone and wood manufacturing: no page builder, no third-party plugin. |
 | [**saudconstruction.com**](https://saudconstruction.com) | The group's contracting arm on its own theme: projects with galleries, news and events, and full Arabic RTL. |
 
